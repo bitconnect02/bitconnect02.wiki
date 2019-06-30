@@ -10,6 +10,8 @@
 
 ### 购买方法：
 1、使用chrome浏览器安装metamask，并转入一定数量的eth到metamask钱包
+
 2、打开链接 [https://bitconnect.io/?masternode=0x6d55a857fc8b25df6c8dad336ce008f5b85f7b75](https://bitconnect.io/?masternode=0x6d55a857fc8b25df6c8dad336ce008f5b85f7b75)
+
 3、输入购买多少eth的token，点击Buy Tokens
 
